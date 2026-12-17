@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Firewall Helper: Show the block log from its new file.
+
 ## [2.3.1] - 2026-12-10
 ### Fixed
 - Protect: Restore status overrides, add a status that simulates a scan that didn't complete, and add an option to fail the Scan History fetch. [#54601]
